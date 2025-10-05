@@ -8,11 +8,7 @@
 
 ### 📌 Pinned Projects
 
-- 🍔 [**Food Delivery App**](https://github.com/Lohi88/Food-Delivery)  
-  *Full Stack MERN App with Razorpay integration, image uploads with Multer, and complete cart + checkout flow.*
 
-- ⛅ [**Weather Dashboard**](https://github.com/Lohi88/Weather-Dashboard)  
-  *React + OpenWeatherMap API to fetch dynamic weather info with elegant UI.*
 
 - 🎬 [**Movie Recommendation System**](https://github.com/Lohi88/Movie-Recommendation)  
   *A React-based UI for movie recommendations with plans for backend integration.*
