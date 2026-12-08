@@ -75,21 +75,21 @@
 ## GitHub Stats
 
 
+
+
 <h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=Lohi88&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Stats"
-    height="180"
-  />
-  <img 
+  <img
     src="https://streak-stats.demolab.com?user=Lohi88&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
     height="180"
   />
 </p>
-## Let's Connect
+
+---
+
+<h2 align="center">Let's Connect</h2>
 
 <p align="center">
   <a href="https://lohitha-portfolio-jet.vercel.app">Portfolio</a> •
