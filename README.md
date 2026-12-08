@@ -68,7 +68,7 @@
 | **Airbnb Clone** | Accommodation booking platform inspired by Airbnb | MERN Stack | Completed |
 | **HotServe** | Full-stack web application for managing services | MERN Stack | Completed |
 | **Zerodha** | Stock trading platform-inspired web application | MERN Stack | Completed |
-| **Connectra** | Full-stack web application for communication and connectivity | MERN Stack | In Progress |
+| **Connectra** | Full-stack web application for communication and connectivity | MERN Stack | Completed |
 
 ---
 ## GitHub Stats
