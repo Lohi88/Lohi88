@@ -71,11 +71,7 @@
 | **Connectra** | Full-stack web application for communication and connectivity | MERN Stack | In Progress |
 
 ---
-
 ## GitHub Stats
-
-
-
 
 <h2 align="center">GitHub Statistics</h2>
 
@@ -86,8 +82,6 @@
     height="180"
   />
 </p>
-
----
 
 <h2 align="center">Let's Connect</h2>
 
