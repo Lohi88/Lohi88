@@ -58,7 +58,7 @@
 
 ---
 
-## Featured Projects
+
 
 ## Featured Projects
 
