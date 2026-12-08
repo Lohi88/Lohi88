@@ -74,14 +74,23 @@
 
 ## GitHub Stats
 
+<h2 align="center">GitHub Statistics</h2>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lohi88&show_icons=true&theme=tokyonight"  />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Lohi88&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs"
+    alt="GitHub Stats"
+    height="180"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lohi88&theme=tokyonight" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=Lohi88&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+    height="180"
+  />
 </p>
-
 ---
 
 ## Let's Connect
