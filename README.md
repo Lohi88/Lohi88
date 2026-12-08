@@ -15,9 +15,9 @@
   <a href="https://www.linkedin.com/in/lohitha-kopanathi-3a77392b6/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:lohithakopanathi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D94F45?style=flat&logo=gmail&logoColor=white" />
-  </a>
+<a href="mailto:lohithakopanathi@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D94F45?style=flat&logo=gmail&logoColor=white" alt="Email" />
+</a>
 </p>
 
 ---
