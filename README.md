@@ -60,13 +60,13 @@
 
 ## Featured Projects
 
-| Project | What it does | Tech stack | Links |
-|:---|:---|:---|:---|
-| **GitnovaX** | GitHub-inspired platform for repository management and code collaboration | MERN Stack | In Progress |
-| **Airbnb Clone** | Accommodation booking platform inspired by Airbnb | MERN Stack | — |
-| **HotServe** | Full-stack web application | MERN Stack | — |
-| **Zerodha** | Stock trading platform-inspired web application | MERN Stack | — |
-| **Connectra** | Full-stack web application | MERN Stack | — |
+| Project | What it does | Tech Stack | Status |
+|:---|:---|:---:|:---:|
+| **GitnovaX** | GitHub-inspired platform for repository management and code collaboration | MERN Stack | 🚧 In Progress |
+| **Airbnb Clone** | Accommodation booking platform inspired by Airbnb | MERN Stack | ✅ Completed |
+| **HotServe** | Full-stack web application | MERN Stack | ✅ Completed |
+| **Zerodha** | Stock trading platform-inspired web application | MERN Stack | ✅ Completed |
+| **Connectra** | Full-stack web application | MERN Stack | 🚧 In Progress |
 
 ---
 
